@@ -76,3 +76,4 @@ code{background:#0f0c1d;border:1px solid var(--line);border-radius:6px;padding:2
 .gallery.auswahl img{aspect-ratio:auto}
 .gallery .breit{grid-column:1/-1}
 figcaption a{display:inline}
+.card.ganz{grid-column:1/-1}
