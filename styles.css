@@ -77,3 +77,13 @@ code{background:#0f0c1d;border:1px solid var(--line);border-radius:6px;padding:2
 .gallery .breit{grid-column:1/-1}
 figcaption a{display:inline}
 .card.ganz{grid-column:1/-1}
+.videoteil{padding-bottom:0}
+.video{max-width:900px}
+.video>a{position:relative}
+.video iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+.video figcaption{color:var(--muted);font-size:.85rem}
+.video figcaption a{display:inline}
+.play{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;background:#080612d9;border:3px solid var(--cyan);transition:transform .15s}
+.play::after{content:"";position:absolute;left:31px;top:21px;border-style:solid;border-width:18px 0 18px 29px;border-color:transparent transparent transparent var(--cyan)}
+.video>a:hover .play{transform:scale(1.1)}
+@media(prefers-reduced-motion:reduce){.play{transition:none}}

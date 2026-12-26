@@ -20,7 +20,7 @@
       <div class="eyebrow">Inoffizielles Fan-Projekt für Star Citizen · PC-VR</div>
       <h1 class="hero-title"><img class="hero-logo" src="logo.svg" width="679" height="172" alt="MiLeVR"><span class="hero-name">NAVIGATOR</span></h1>
       <p class="lead">Finde deinen Weg im Verse, ohne die Brille abzusetzen. Der Navigator zeigt dir Richtung und Entfernung zu deinem Ziel auf einer Tafel in VR.</p>
-      <div class="buttons"><a class="btn primary" href="#bilder">Einblicke / Preview</a><a class="btn" href="#en" lang="en">Read in English</a></div>
+      <div class="buttons"><a class="btn primary" href="#video">Video</a><a class="btn" href="#bilder">Einblicke / Preview</a><a class="btn" href="#en" lang="en">Read in English</a></div>
       <img class="hero-bild" src="bilder/gatac.jpg" width="700" height="700" alt="Tafel des Navigators: Kompass, Ziel Hickes Research Outpost, 38,4 Kilometer, 14 Grad rechts" fetchpriority="high">
     </div>
   </header>
@@ -29,6 +29,14 @@
     <p lang="en"><strong>In development.</strong> The navigator is currently being tested. There is no download yet; it will appear on this page later.</p>
   </aside>
   <main>
+    <section class="videoteil" id="video" aria-labelledby="video-title">
+      <div class="eyebrow">Video</div>
+      <h2 id="video-title">Der Navigator im Einsatz <span lang="en">/ See it in action</span></h2>
+      <figure class="video">
+        <a id="video-start" href="https://www.youtube.com/watch?v=wkI3dkJnUMo" aria-label="Video abspielen / Play video"><img src="bilder/video.jpg" width="1280" height="720" decoding="async" alt="Vorschaubild: Star Citizen VR bekommt ein Navi! MiLeVR Navigator, First Look"><span class="play" aria-hidden="true"></span></a>
+        <figcaption>Mit dem Klick auf das Bild wird das Video von YouTube geladen. Dabei gehen Daten wie deine IP-Adresse an Google. Mehr dazu in der <a href="datenschutz.html#de">Datenschutzerklärung</a>.<br><span lang="en">Clicking the image loads the video from YouTube and sends data such as your IP address to Google. See the <a href="datenschutz.html#en">Privacy Policy</a>.</span></figcaption>
+      </figure>
+    </section>
     <section id="de" aria-labelledby="de-title">
       <div class="eyebrow">Deutsch</div>
       <h2 id="de-title">Dein Wegweiser im Cockpit</h2>
@@ -115,5 +123,19 @@
     <div><a href="index.html">Startseite / Home</a> · <a href="mailto:milevr@lebang.de">Kontakt / Support</a> · <a href="impressum.html">Impressum / Legal Notice</a> · <a href="datenschutz.html">Datenschutzerklärung / Privacy Policy</a></div>
   </footer>
 </div>
+<script>
+document.getElementById("video-start").addEventListener("click", e => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault();
+  const f = document.createElement("iframe");
+  f.src = "https://www.youtube-nocookie.com/embed/wkI3dkJnUMo?autoplay=1&rel=0";
+  f.title = "MiLeVR Navigator – First Look (YouTube)";
+  f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+  f.allowFullscreen = true;
+  f.referrerPolicy = "strict-origin-when-cross-origin";
+  e.currentTarget.replaceWith(f);
+  f.focus();
+});
+</script>
 </body>
 </html>
