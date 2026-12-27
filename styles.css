@@ -87,3 +87,14 @@ figcaption a{display:inline}
 .play::after{content:"";position:absolute;left:31px;top:21px;border-style:solid;border-width:18px 0 18px 29px;border-color:transparent transparent transparent var(--cyan)}
 .video>a:hover .play{transform:scale(1.1)}
 @media(prefers-reduced-motion:reduce){.play{transition:none}}
+.release h2{font-size:1.6rem;margin:0 0 14px;color:var(--text)}
+.release p+p,.release details{margin-top:16px}
+.release details p{margin-top:10px}
+.release summary{cursor:pointer;color:var(--cyan)}
+.release summary:focus-visible{outline:3px solid var(--cyan);outline-offset:5px}
+.release .klein{font-size:.9rem;margin-top:16px}
+.lang a[aria-current]{color:var(--text);font-weight:700}
+.sprachhinweis{margin:16px 0 0;padding:10px 16px;border:1px solid var(--line);border-radius:10px;background:var(--panel);text-align:center}
+.sprachhinweis[hidden]{display:none}
+.einzeln{grid-template-columns:minmax(0,760px)}
+.einzeln.schmal{grid-template-columns:minmax(0,560px)}
