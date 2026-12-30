@@ -33,7 +33,7 @@
   <main id="inhalt">
     <section class="release" id="download" aria-labelledby="download-title">
       <h2 id="download-title">Download</h2>
-      <p><strong>Version 1.0.0 für Windows</strong>, kostenlos, rund 40 MB. Die Einrichtung führt dich danach Schritt für Schritt weiter.</p>
+      <p><strong>Version 1.0.10 für Windows</strong>, kostenlos, rund 40 MB. Die Einrichtung führt dich danach Schritt für Schritt weiter.</p>
       <p><a class="btn primary" href="https://github.com/MiLeVR/milevr-navigator/releases/latest/download/MiLeVR_Navigator_Setup.exe">Herunterladen</a></p>
       <details><summary>Windows zeigt eine Warnung?</summary>
         <p>Der Installer ist nicht digital signiert, deshalb kennt Windows den Herausgeber nicht. Es kann dann „Der Computer wurde durch Windows geschützt“ erscheinen. Lade die Datei nur von hier. Möchtest du sie installieren, klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.</p>
@@ -53,12 +53,12 @@
       <h2 id="funktionen-title">Dein Wegweiser im Cockpit</h2>
       <p class="intro">Der MiLeVR Navigator läuft auf deinem PC neben dem Spiel. Er zeigt nur an und löst keine Aktionen im Spiel aus. Er ist kostenlos und werbefrei.</p>
       <div class="grid">
-        <article class="card"><h3>Immer auf Kurs</h3><p>Kompass, Richtung, Entfernung und Ankunftszeit zu deinem Ziel, direkt in der VR-Brille. Beim Quantum-Sprung siehst du Restzeit und Reststrecke.</p></article>
-        <article class="card"><h3>Orte in drei Systemen</h3><p>Ziele auf Planeten und Monden in Stanton, Pyro und Nyx: erst das System, dann den Himmelskörper, dann den Ort wählen, oder einfach suchen. Favoriten stehen ganz oben.</p></article>
+        <article class="card"><h3>Immer auf Kurs</h3><p>Kompass, Richtung, Entfernung und Ankunftszeit zu deinem Ziel, direkt in der VR-Brille. Beim Quantum-Sprung siehst du Restzeit, Reststrecke und deine Geschwindigkeit in km/s.</p></article>
+        <article class="card"><h3>Orte in drei Systemen</h3><p>Ziele auf Planeten und Monden in Stanton, Pyro und Nyx: erst das System, dann den Himmelskörper, dann den Ort wählen, oder einfach suchen. Auch neun Raumstationen sind dabei. Favoriten stehen ganz oben.</p></article>
         <article class="card"><h3>Flugdaten im Blick</h3><p>Ohne Ziel zeigt die Tafel Tempo, Höhe, Steigen und Sinken sowie Treibstoff, Schilde und Hülle.</p></article>
         <article class="card"><h3>Sicher landen</h3><p>Dicht über dem Boden zeigt die Tafel groß die Höhe und wie schnell du sinkst. Ist das Fahrwerk noch eingefahren, warnt sie dich, auf Wunsch auch mit einer Ansage.</p></article>
-        <article class="card"><h3>Aufträge verfolgen</h3><p>Auf Wunsch wird der Ort aus deinem Auftrag automatisch dein Ziel. Bei Kurieraufträgen geht es erst zum Abholen und danach zur Abgabe.</p></article>
-        <article class="card"><h3>Passende Sprungpunkte</h3><p>Du kannst ein Ziel nicht direkt anspringen? Der Navigator nennt dir Orte in der Nähe, die per Quantum erreichbar sind.</p></article>
+        <article class="card"><h3>Aufträge verfolgen</h3><p>Auf Wunsch wird der Ort aus deinem Auftrag automatisch dein Ziel. Bei Kurier- und Frachtaufträgen geht es erst zum Abholen und danach zur Abgabe, auch zu Raumstationen und in andere Systeme.</p></article>
+        <article class="card"><h3>Der Weg zum Ziel</h3><p>Du kannst ein Ziel nicht direkt anspringen? Der Navigator nennt dir Orte in der Nähe, die per Quantum erreichbar sind. Liegt es in einem anderen System, schickt er dich zuerst zum passenden Gateway.</p></article>
         <article class="card"><h3>Auch zu Fuß dabei</h3><p>Gesundheit, Sauerstoff, Hunger, Durst, Temperatur und Schwerkraft. Wird etwas knapp, färbt sich die Anzeige rot.</p></article>
         <article class="card"><h3>Passend zum Schiff</h3><p>Beim Einsteigen wechselt die Tafel ihr Design, oder du legst eine feste Farbe fest. Alle Designs sind selbst gezeichnet, ohne offizielle Logos oder Grafiken.</p></article>
         <article class="card"><h3>Ziele in VR wählen</h3><p>Auf Wunsch wählst du dein Ziel im Browser deines Headsets oder am Handy, nur in deinem Heimnetz und nur mit gekoppelten Geräten.</p></article>
@@ -71,8 +71,14 @@
       <p class="intro">Die Anzeige mit Beispielwerten.</p>
       <div class="gallery drei">
         <figure><img src="bilder/flug_de.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="Flugansicht mit Tempo, Höhe und Ringen für Treibstoff, Schilde und Hülle"><figcaption>Flug</figcaption></figure>
-        <figure><img src="bilder/quantum_de.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="Quantum-Ansicht mit Restzeit und Fortschrittsbalken"><figcaption>Quantum-Sprung</figcaption></figure>
+        <figure><img src="bilder/quantum_de.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="Quantum-Ansicht mit 42 Sekunden Restzeit, Geschwindigkeit 118.000 Kilometer pro Sekunde und Fortschrittsbalken"><figcaption>Quantum-Sprung</figcaption></figure>
         <figure><img src="bilder/zufuss_de.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="Fußgänger-Ansicht mit Gesundheit, Sauerstoff, Sättigung und Flüssigkeit"><figcaption>Zu Fuß</figcaption></figure>
+      </div>
+      <h3 class="sub">Raumstationen und andere Systeme</h3>
+      <p class="intro">Raumstationen kannst du als Ziel wählen oder aus deinem Auftrag übernehmen lassen. Nach <code>/showlocation</code> siehst du, wie weit es noch ist. Liegt das Ziel in einem anderen System, nennt dir die Tafel zuerst das Gateway.</p>
+      <div class="gallery">
+        <figure><img src="bilder/station_de.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="Tafel mit dem Ziel Port Tressler: Raumstation bei microTech, 7,5 Megameter ab Position 12"><figcaption>Raumstation als Ziel</figcaption></figure>
+        <figure><img src="bilder/gateway_de.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="Tafel mit dem Ziel Ruin Station: liegt im Pyro-System, spring zuerst zum Pyro-Gateway"><figcaption>Ziel in einem anderen System</figcaption></figure>
       </div>
       <h3 class="sub">Landehilfe</h3>
       <p class="intro">Fliegst du langsam und tief, schaltet die Tafel von selbst um: Höhe über dem Boden, Sinken, Tempo und Fahrwerk auf einen Blick.</p>
@@ -88,7 +94,7 @@
         <figure class="breit"><img src="bilder/ziel_bild_de.jpg" width="1300" height="960" loading="lazy" decoding="async" alt="Bild des Bunkers HDOF-Palomar auf Hurston in der Zielauswahl, darunter die Knöpfe Als Ziel wählen und Schließen"><figcaption>3. Bild ansehen und losfliegen<br>Foto: Graupunkt, <a href="https://starmap.space/maps/index.php?locationid=382">StarMap</a></figcaption></figure>
       </div>
       <h3 class="sub">Aufträge verfolgen</h3>
-      <p class="intro">Bei einem Kurierauftrag siehst du alle Schritte, die noch offen sind. Der Abholort ist zuerst dein Ziel, nach dem Abholen folgt automatisch die Abgabe. Einen anderen Schritt wählst du einfach durch Antippen. Diese Funktion schaltest du in den Einstellungen ein.</p>
+      <p class="intro">Bei Kurier- und Frachtaufträgen siehst du die Schritte, die noch offen sind. Der Abholort ist zuerst dein Ziel, nach dem Abholen folgt automatisch die Abgabe. Einen anderen Schritt wählst du einfach durch Antippen. In den Einstellungen schaltest du dafür „Automatisch übernehmen“ und „Auftragszeilen aus der Game.log lesen“ ein.</p>
       <div class="gallery auswahl einzeln">
         <figure><img src="bilder/auftrag_de.png" width="1120" height="818" loading="lazy" decoding="async" alt="Zielauswahl mit einem Kurierauftrag: Abholen bei HDMS-Edmond ist das aktuelle Ziel, darunter Abgeben bei HDMS-Oparei"><figcaption>Die Schritte eines Kurierauftrags</figcaption></figure>
       </div>
@@ -113,11 +119,11 @@
       <h3 class="sub">Das brauchst du</h3>
       <ul class="steps"><li>Windows-PC mit <strong>Star Citizen</strong> und eingeschalteter Option „Spiel-Telemetrie“ (englisch „Game Telemetry“)</li><li>Das kostenlose Programm <a href="https://openkneeboard.com">OpenKneeboard</a> für die Anzeige in der VR-Brille. Die Einrichtung installiert es auf Wunsch und trägt die Tafel ein</li><li>Eine VR-Brille am PC. Getestet bisher nur mit <strong>Meta Quest 3 und Virtual Desktop</strong></li></ul>
       <h3 class="sub">Gut zu wissen</h3>
-      <ul class="steps"><li>Das Spiel meldet keine laufende Position. Du gibst deshalb ab und zu <code>/showlocation</code> in den Chat ein. Dazwischen rechnet der Navigator mit und wird dabei langsam ungenauer.</li><li>Einzelne Orte können fehlen oder verschoben sein. In Pyro und Nyx sind erst einzelne Orte im Spiel überprüft.</li><li>Die Übernahme aus Aufträgen ist aus, bis du sie einschaltest. Nicht jeder Auftrag nennt einen genauen Ort, und Raumstationen kann der Navigator noch nicht als Ziel anzeigen.</li><li>Die Landehilfe misst nur senkrecht nach unten. Hindernisse neben dir erkennt sie nicht.</li><li>Programm und Sprachansagen gibt es auf Deutsch und Englisch.</li></ul>
+      <ul class="steps"><li>Das Spiel meldet keine laufende Position. Du gibst deshalb ab und zu <code>/showlocation</code> in den Chat ein. Dazwischen rechnet der Navigator mit und wird dabei langsam ungenauer.</li><li>Einzelne Orte können fehlen oder verschoben sein. In Pyro und Nyx sind erst einzelne Orte im Spiel überprüft.</li><li>Im All meldet das Spiel keine Richtung. Zu Raumstationen zeigt der Navigator deshalb nur die Entfernung. Stationen an Lagrange-Punkten kennt er nur mit Namen, wenn dein Auftrag sie nennt.</li><li>Die Übernahme aus Aufträgen ist aus, bis du sie einschaltest. Nicht jeder Auftrag nennt einen genauen Ort. Manchmal verrät das Spiel den Abholort erst, wenn du dort ankommst. Dann sagt dir der Navigator, dass er ihn nicht kennt.</li><li>Die Landehilfe misst nur senkrecht nach unten. Hindernisse neben dir erkennt sie nicht.</li><li>Programm und Sprachansagen gibt es auf Deutsch und Englisch.</li></ul>
       <h3 class="sub">Deine Daten bleiben bei dir</h3>
       <p class="intro">Kein Konto, kein Tracking, keine Daten an den Entwickler. Ins Internet geht der Navigator nur, wenn du das Bild eines Ortes ansiehst (StarMap) oder OpenKneeboard über die Einrichtung installierst. Alles Weitere steht in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
       <h3 class="sub">Danke</h3>
-      <p class="intro">Die Ortsdaten und die Bilder der Orte stammen von <a href="https://starmap.space">StarMap</a> von Graupunkt und der Community.</p>
+      <p class="intro">Die Ortsdaten und die Bilder der Orte stammen von <a href="https://starmap.space">StarMap</a> von Graupunkt und der Community. Die Position von Everus Harbor kommt aus <a href="https://github.com/Valalol/Star-Citizen-Navigation">Star-Citizen-Navigation</a> von Valalol.</p>
     </section>
   </main>
   <p class="hinweis">Inoffizielles, unabhängiges und kostenloses Fan-Projekt. Es wird von Roberts Space Industries oder Cloud Imperium Games weder unterstützt noch empfohlen. Star Citizen und die Namen der Schiffshersteller sind Marken ihrer Inhaber.</p>
