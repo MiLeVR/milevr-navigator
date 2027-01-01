@@ -71,6 +71,9 @@ h3.sub{margin:36px 0 10px;font-size:1.3rem}
 .legal .card p{margin:0 0 12px}
 .legal .card strong{color:var(--text)}
 code{background:#0f0c1d;border:1px solid var(--line);border-radius:6px;padding:2px 7px;overflow-wrap:anywhere}
+.vier{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.vier{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.vier{grid-template-columns:1fr}}
 @media(max-width:900px){.drei{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.drei{grid-template-columns:1fr}}
 .gallery.auswahl img{aspect-ratio:auto}
