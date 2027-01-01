@@ -32,7 +32,7 @@
   <main id="inhalt">
     <section class="release" id="download" aria-labelledby="download-title">
       <h2 id="download-title">Download</h2>
-      <p><strong>Version 1.0.15 for Windows</strong>, free, about 40 MB. The setup page then guides you step by step.</p>
+      <p><strong>Version 1.0.17 for Windows</strong>, free, about 40 MB. The setup page then guides you step by step.</p>
       <p><a class="btn primary" href="https://github.com/MiLeVR/milevr-navigator/releases/latest/download/MiLeVR_Navigator_Setup.exe">Download</a></p>
       <details><summary>Windows shows a warning?</summary>
         <p>The installer is not digitally signed, so Windows does not recognise the publisher. You may see “Windows protected your PC”. Only download the file from here. If you want to install it, click “More info” and then “Run anyway”.</p>
@@ -54,11 +54,11 @@
       <div class="grid">
         <article class="card"><h3>Always on course</h3><p>Compass, direction, distance and arrival time to your target, right inside your headset. During a quantum jump you see the remaining time and distance and your speed in km/s.</p></article>
         <article class="card"><h3>Places in three systems</h3><p>Targets on planets and moons in Stanton, Pyro and Nyx: pick the system, then the planet or moon, then the place, or simply search. Nine space stations are included, too. Favourites stay at the top.</p></article>
-        <article class="card"><h3>Flight data at a glance</h3><p>Without a target, the panel shows speed, altitude, climb and descent as well as fuel, shields and hull.</p></article>
+        <article class="card"><h3>Flight data at a glance</h3><p>Without a target, the panel shows speed, altitude, climb and descent as well as fuel, shields and hull. You also see roughly how long your hydrogen will last and how far your quantum fuel will take you.</p></article>
         <article class="card"><h3>Land safely</h3><p>Close to the ground, the panel shows your height in large digits and how fast you are descending. If your landing gear is still up, it warns you, with a voice announcement if you like.</p></article>
         <article class="card"><h3>Follow your contracts</h3><p>If you like, the place from your contract automatically becomes your target. For courier and hauling contracts, it guides you to the pickup first and then to the drop-off, including space stations and other systems.</p></article>
         <article class="card"><h3>The way to your target</h3><p>Can't quantum travel straight to your target? The navigator names places nearby that you can jump to. If it is in another system, it sends you to the right gateway first.</p></article>
-        <article class="card"><h3>On foot, too</h3><p>Health, oxygen, hunger, thirst, temperature and gravity. When something runs low, the display turns red.</p></article>
+        <article class="card"><h3>On foot, too</h3><p>Health, oxygen, hunger, thirst, temperature and gravity. For hunger and thirst, you also see how much time you have left. When something runs low, the display turns red.</p></article>
         <article class="card"><h3>Matches your ship</h3><p>The panel changes its design when you board a ship, or you can pick one fixed colour. There are eight designs to choose from. All designs are drawn from scratch, without official logos or artwork.</p></article>
         <article class="card"><h3>Pick targets in VR</h3><p>If you like, choose your target in your headset’s browser or on your phone, only within your home network and only with paired devices.</p></article>
         <article class="card ganz"><h3>Adjust everything without taking off your headset</h3><p>Change the opacity, size, position and tilt of the panel right in VR, in your headset’s browser and while you play. If it sits at an odd angle, recenter it or go back to the starting position. The setup and all other settings are available there, too.</p></article>
@@ -69,9 +69,9 @@
       <h2 id="bilder-title">The panel</h2>
       <p class="intro">The display with sample values.</p>
       <div class="gallery drei">
-        <figure><img src="bilder/flug_en.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="Flight view with speed, altitude and rings for fuel, shields and hull"><figcaption>Flight</figcaption></figure>
+        <figure><img src="bilder/flug_en.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="Flight view with speed, altitude and rings for fuel, shields and hull, plus the time left for hydrogen and the range for quantum fuel"><figcaption>Flight</figcaption></figure>
         <figure><img src="bilder/quantum_en.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="Quantum view with 42 seconds remaining, a speed of 118,000 kilometers per second and a progress bar"><figcaption>Quantum jump</figcaption></figure>
-        <figure><img src="bilder/zufuss_en.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="On-foot view with health, oxygen, satiety and hydration"><figcaption>On foot</figcaption></figure>
+        <figure><img src="bilder/zufuss_en.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="On-foot view with health, oxygen, satiety and hydration, the last two with the time left"><figcaption>On foot</figcaption></figure>
       </div>
       <h3 class="sub">Space stations and other systems</h3>
       <p class="intro">Pick a space station as your target, or let the navigator take it from your contract. After <code>/showlocation</code> you see how far it still is. If the target is in another system, the panel names the gateway first.</p>
@@ -126,7 +126,7 @@
       <h3 class="sub">What you need</h3>
       <ul class="steps"><li>A Windows PC with <strong>Star Citizen</strong> and the “Game Telemetry” option turned on</li><li>The free program <a href="https://openkneeboard.com">OpenKneeboard</a> to show the panel in your headset. The setup page can install it for you and add the panel</li><li>A VR headset connected to your PC. So far tested only with <strong>Meta Quest 3 and Virtual Desktop</strong></li></ul>
       <h3 class="sub">Good to know</h3>
-      <ul class="steps"><li>The game does not report your position continuously, so you type <code>/showlocation</code> into the chat from time to time. In between, the navigator estimates your position and slowly becomes less accurate.</li><li>Some places may be missing or slightly off. In Pyro and Nyx, only a few places have been checked in the game so far.</li><li>The game reports no direction in space, so the navigator only shows the distance to space stations. It knows stations at Lagrange points by name only, when your contract mentions them.</li><li>Contract targets are off until you turn them on. Not every contract names an exact place. Sometimes the game only reveals the pickup location when you get there. The navigator then tells you that it doesn't know it.</li><li>The landing aid only measures straight down. It does not detect obstacles next to you.</li><li>The program and voice announcements are available in German and English.</li></ul>
+      <ul class="steps"><li>The game does not report your position continuously, so you type <code>/showlocation</code> into the chat from time to time. In between, the navigator estimates your position and slowly becomes less accurate.</li><li>Some places may be missing or slightly off. In Pyro and Nyx, only a few places have been checked in the game so far.</li><li>The game reports no direction in space, so the navigator only shows the distance to space stations. It knows stations at Lagrange points by name only, when your contract mentions them.</li><li>Contract targets are off until you turn them on. Not every contract names an exact place. Sometimes the game only reveals the pickup location when you get there. The navigator then tells you that it doesn't know it.</li><li>Time left and range are estimates based on your consumption so far. The quantum range appears once you have made a jump of about 2 Gm or more with that ship.</li><li>The landing aid only measures straight down. It does not detect obstacles next to you.</li><li>The program and voice announcements are available in German and English.</li></ul>
       <h3 class="sub">Your data stays with you</h3>
       <p class="intro">No account, no tracking, no data sent to the developer. The navigator only goes online when you view the image of a place (StarMap) or install OpenKneeboard through the setup page. Read more in the <a href="privacy.html">Privacy Policy</a>.</p>
       <h3 class="sub">Thank you</h3>
